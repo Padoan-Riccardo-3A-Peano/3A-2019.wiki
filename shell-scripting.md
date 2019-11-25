@@ -10,3 +10,5 @@ contenitore
 ### ""
 scrivere nome attaccato
 
+### for
+(for)per una variabile,(do)fai, (done)finisci
