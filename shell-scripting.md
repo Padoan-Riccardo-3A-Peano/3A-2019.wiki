@@ -11,6 +11,6 @@ contenitore
 scrivere nome attaccato
 
 ### for
-(for)per una variabile,(do)fai, (done)finisci
+guardare file script.sh e nome.sh; (for)per una variabile,(do)fai, (done)finisci   
 
 shell script nano= per creare un file sh e editarlo source=per eseguirlo esistono 2 tipi di comandi: -interni(help) -esterni
