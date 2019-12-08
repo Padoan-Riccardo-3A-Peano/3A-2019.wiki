@@ -1,16 +1,37 @@
+### Shell
+programma che da la possibilità di interagire con il sistema operativo
+
+### Programma
 nano nome.sh |
 for nome in "Mario Bianchi" "Roberto Rossi" "Veronica Verdi"|
 do|
 echo $nome|
 done
 
-### variabile
-contenitore
+### Variabile
+contenitore di dati(stringhe)
 
 ### ""
 scrivere nome attaccato
 
-### for
+### For
 guardare file script.sh e nome.sh; (for)per una variabile,(do)fai, (done)finisci   
 
-shell script nano= per creare un file sh e editarlo source=per eseguirlo esistono 2 tipi di comandi: -interni(help) -esterni
+### PATH
+PATH=$PATH;/home/user : per cercare comandi esterni
+
+### If
+if[$nome="Lorenzo"] || [$nome="Riccardo"]| 
+then|
+* ||= or
+* &&= and
+* **Programma**|
+echo inserisci la tua età|
+read età|
+if[$età -gt 18]
+then|
+echo puoi accedere|
+else|
+echo non sei idoneo
+
+
