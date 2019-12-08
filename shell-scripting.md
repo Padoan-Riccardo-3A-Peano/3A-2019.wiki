@@ -1,12 +1,11 @@
 ### Shell
-programma che da la possibilità di interagire con il sistema operativo
+programma che da la possibilità di interagire con il sistema operativo, interprete dei comandi
 
-### Programma
-nano nome.sh |
+> nano nome.sh |
 for nome in "Mario Bianchi" "Roberto Rossi" "Veronica Verdi"|
 do|
 echo $nome|
-done
+done> 
 
 ### Variabile
 contenitore di dati(stringhe)
