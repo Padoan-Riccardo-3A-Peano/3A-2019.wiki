@@ -32,5 +32,3 @@ then|
 echo puoi accedere|
 else|
 echo non sei idoneo
-
-
