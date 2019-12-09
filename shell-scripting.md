@@ -32,3 +32,6 @@ then|
 echo puoi accedere|
 else|
 echo non sei idoneo
+
+### nc
+creare un collegamento tra cliente e servizio
