@@ -6,5 +6,5 @@ per creare una stanza
 per entrare in una stanza
 ### figlet +parola/frase
 per scrivere una parola/frase e viene stampata a schermo in un carattere speciale
-### Porta 
+### porta 
 per indirizzare un (pacchetto) da un computer a un altro per poi andare nel programma giusto attraverso il sistema operativo attraverso una **porta**
