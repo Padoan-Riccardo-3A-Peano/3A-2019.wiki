@@ -1,6 +1,6 @@
 ### if confing
 per visualizzare i dati del computer e anche l'indirizzo IP
-### nc -l -p password
+### nc -l -p +password
 per creare una stanza
 ### nc +indirizzo IP +password
 per entrare in una stanza
